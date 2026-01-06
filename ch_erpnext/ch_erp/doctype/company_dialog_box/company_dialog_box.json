@@ -5,7 +5,8 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "company"
+  "company",
+  "date"
  ],
  "fields": [
   {
@@ -13,12 +14,17 @@
    "fieldtype": "Link",
    "label": "Company",
    "options": "Company"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-01-06 15:34:07.714979",
+ "modified": "2026-01-06 16:13:19.918928",
  "modified_by": "Administrator",
  "module": "CH ERP",
  "name": "Company Dialog box",
