@@ -12,8 +12,8 @@
  "is_hidden": 0,
  "label": "CH ERP",
  "links": [],
- "modified": "2026-01-06 16:23:32.653851",
- "modified_by": "Administrator",
+ "modified": "2026-01-06 17:23:23.645055",
+ "modified_by": "mahalakshmi@gostack.com",
  "module": "CH ERP",
  "name": "CH ERP",
  "number_cards": [],
@@ -22,7 +22,7 @@
  "public": 1,
  "quick_lists": [],
  "roles": [],
- "sequence_id": 8.0,
+ "sequence_id": 1.0,
  "shortcuts": [],
  "title": "CH ERP"
 }
