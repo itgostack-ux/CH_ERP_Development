@@ -246,4 +246,10 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+before_request = [
+    "ch_erpnext.utils.login_guard.enforce_company_selection"
+]
 
+app_include_js = [
+    "/assets/ch_erpnext/js/post_login_company.js"
+]

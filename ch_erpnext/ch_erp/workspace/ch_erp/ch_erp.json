@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"id\":\"a-zh2qgSRU\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">CH ERP</span>\",\"col\":12}}]",
+ "content": "[{\"id\":\"a-zh2qgSRU\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">CH ERP</span>\",\"col\":12}},{\"id\":\"rNsyQpxhsy\",\"type\":\"card\",\"data\":{\"card_name\":\"Buying Module\",\"col\":4}}]",
  "creation": "2026-01-06 15:47:11.212325",
  "custom_blocks": [],
  "docstatus": 0,
@@ -11,18 +11,38 @@
  "indicator_color": "green",
  "is_hidden": 0,
  "label": "CH ERP",
- "links": [],
- "modified": "2026-01-06 17:35:26.520787",
- "modified_by": "mahalakshmi@gostack.com",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Buying Module",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purchase Order",
+   "link_count": 0,
+   "link_to": "Purchase Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-01-08 13:15:37.044410",
+ "modified_by": "Administrator",
  "module": "CH ERP",
  "name": "CH ERP",
  "number_cards": [],
  "owner": "Administrator",
- "parent_page": "Recruitment",
+ "parent_page": "",
  "public": 1,
  "quick_lists": [],
  "roles": [],
- "sequence_id": 9.0,
+ "sequence_id": 1.0,
  "shortcuts": [],
  "title": "CH ERP"
 }
